@@ -1,6 +1,6 @@
 
 package br.com.alura.comex.controller;
-
+import br.com.alura.comex.controller.dto.CategoriaRequest;
 import br.com.alura.comex.model.Categoria;
 import br.com.alura.comex.model.StatusCategoria;
 import br.com.alura.comex.repository.CategoriaRepository;

@@ -1,4 +1,4 @@
-package br.com.alura.comex.controller;
+package br.com.alura.comex.controller.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -6,7 +6,7 @@ import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 import java.math.BigDecimal;
 
-public class ProdutoRequest {
+public class ProdutoRequest {   
 
     @NotBlank(message = "O nome é obrigatório.")
     @Size(min = 2, message = "O nome deve ter pelo menos 2 caracteres.")

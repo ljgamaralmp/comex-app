@@ -1,6 +1,7 @@
 
 package br.com.alura.comex.controller;
 
+import br.com.alura.comex.controller.dto.ProdutoRequest;
 import br.com.alura.comex.model.Produto;
 import br.com.alura.comex.service.ProdutoService;
 import jakarta.validation.Valid;

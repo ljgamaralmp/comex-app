@@ -1,6 +1,6 @@
 package br.com.alura.comex.service;
 
-import br.com.alura.comex.controller.ProdutoRequest;
+import br.com.alura.comex.controller.dto.ProdutoRequest;
 import br.com.alura.comex.model.Categoria;
 import br.com.alura.comex.model.Produto;
 import br.com.alura.comex.repository.CategoriaRepository;
